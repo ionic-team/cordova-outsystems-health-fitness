@@ -44,6 +44,13 @@ let permissions = {
         configValue: undefined,
         wasSet: false
     },
+    ActiveCaloriesBurned: {
+        variableName: "ActiveCaloriesBurned",
+        readPermission: "android.permission.health.READ_ACTIVE_CALORIES_BURNED",
+        writePermission: "android.permission.health.WRITE_ACTIVE_CALORIES_BURNED",
+        configValue: undefined,
+        wasSet: false
+    },
     Sleep: {
         variableName: "Sleep",
         readPermission: "android.permission.health.READ_SLEEP",
@@ -122,7 +129,7 @@ let groupPermissions = {
         // we'll use these to know if we should set individual permissions or not
         // e.g. when checking HeartRate, if all healthVariables were already set, we don't need to add it again
         wasSet: false,
-        groupVariables: ["Steps", "CaloriesBurned", "WalkingSpeed", "Distance"]
+        groupVariables: ["Steps", "CaloriesBurned", "ActiveCaloriesBurned", "WalkingSpeed", "Distance"]
     },
     HealthVariables: {
         variableName: "HealthVariables",

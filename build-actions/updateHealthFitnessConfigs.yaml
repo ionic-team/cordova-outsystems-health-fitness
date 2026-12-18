@@ -38,6 +38,9 @@ variables:
   CALORIES_BURNED:
     type: string
     default: ""
+  ACTIVE_CALORIES_BURNED:
+    type: string
+    default: ""
   SLEEP:
     type: string
     default: ""
@@ -175,6 +178,7 @@ platforms:
             WEIGHT: $WEIGHT
             HEIGHT: $HEIGHT
             CALORIES_BURNED: $CALORIES_BURNED
+            ACTIVE_CALORIES_BURNED: $ACTIVE_CALORIES_BURNED
             SLEEP: $SLEEP
             BLOOD_PRESSURE: $BLOOD_PRESSURE
             BLOOD_GLUCOSE: $BLOOD_GLUCOSE
