@@ -23,3 +23,9 @@ Health & Fitness Cordova plugin for OutSystems applications, providing access to
 This repository replaces [OutSystems/cordova-outsystems-healthfitness](https://github.com/OutSystems/cordova-outsystems-healthfitness), which is no longer maintained. The plugin ID (`com.outsystems.plugins.healthfitness`) is unchanged; only the source location and native library dependencies have moved.
 
 A few API-surface changes were also made in this move - see [CHANGELOG.md](CHANGELOG.md) for details (method rename, two removed methods that were never implemented, and the relocation of the Capacitor-consumption hooks to [`capacitor-health-fitness`](https://github.com/ionic-team/capacitor-health-fitness)).
+
+## Active calories burned
+
+`ACTIVE_CALORIES_BURNED` reads active energy only. On Android it maps to Health Connect's `ActiveCaloriesBurnedRecord`, while `CALORIES_BURNED` is total energy (active + basal). On iOS both variables return active energy, because HealthKit has no total-calories type.
+
+On iOS, `ACTIVE_CALORIES_BURNED` requires the Swift Package Manager integration (`IONHealthFitnessLib` 2.1.0 or later). CocoaPods is no longer updated and stays on 2.0.0, where the variable is not available and returns error 100 ("Variable not available.").
