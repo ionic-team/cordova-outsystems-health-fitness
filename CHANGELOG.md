@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/ionic-team/cordova-outsystems-health-fitness/compare/1.1.3...1.2.0) (2026-12-22)
+
+
+### Features
+
+* add ACTIVE_CALORIES_BURNED variable ([#10](https://github.com/ionic-team/cordova-outsystems-health-fitness/issues/10)) ([507f2fd](https://github.com/ionic-team/cordova-outsystems-health-fitness/commit/507f2fdc74a79f9b1ac351759a8d7a47881e85d7))
+
 ## [1.1.3](https://github.com/ionic-team/cordova-outsystems-health-fitness/compare/1.1.2...1.1.3) (2026-11-27)
 
 
